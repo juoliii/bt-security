@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.juoliii</groupId>
     <artifactId>bt-security</artifactId>
-    <version>1.0.4</version>
+    <version>2.0.0</version>
     <packaging>jar</packaging>
     <name>Archetype - bt-security</name>
     <description>bt-security</description>
@@ -54,12 +54,6 @@
             <version>2.0.52</version>
         </dependency>
 
-        <dependency>
-            <groupId>com.github.penggle</groupId>
-            <artifactId>kaptcha</artifactId>
-            <version>2.3.2</version>
-        </dependency>
-
     </dependencies>
 
     <licenses>
@@ -89,7 +83,7 @@
             <dependency>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-dependencies</artifactId>
-                <version>2.7.6</version>
+                <version>3.5.10</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>

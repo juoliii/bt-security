@@ -3,11 +3,11 @@ package com.bitian.security.spring;
 import com.alibaba.fastjson.JSON;
 import com.bitian.common.dto.ResultJson;
 import com.bitian.common.enums.ResultCode;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.security.core.AuthenticationException;
 import org.springframework.security.web.AuthenticationEntryPoint;
 
-import javax.servlet.http.HttpServletRequest;
-import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.io.PrintWriter;
 import java.io.Serializable;
